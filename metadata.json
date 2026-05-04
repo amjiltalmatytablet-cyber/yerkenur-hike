@@ -1,0 +1,12 @@
+{
+  "name": "Almaty Hike Matchmaker",
+  "description": "Premium mountain trail guide for Almaty. Matches hikers with Shymbulak, Medeu, and Kok-Tobe trails based on fitness, providing real-time AI safety briefings.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "AI Recommendations",
+    "Interactive Maps",
+    "Multilingual Support"
+  ]
+}

@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@layer base {
+  @import url('https://unpkg.com/leaflet@1.9.4/dist/leaflet.css');
+  @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;900&family=JetBrains+Mono:wght@400;500&display=swap');
+
+  :root {
+    --font-sans: 'Outfit', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  body {
+    background-color: var(--color-emerald-50);
+    color: var(--color-slate-900);
+    font-family: var(--font-sans);
+  }
+}
+
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+  border-radius: 2rem;
+  background: var(--color-slate-100);
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 10px;
+}
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-primary: var(--color-emerald-600);
+  --color-brand-bg: var(--color-emerald-50);
+  --color-brand-text: var(--color-emerald-900);
+}
+
